@@ -40,6 +40,8 @@ const booksSlice = createSlice({
     toggleFavorite: (state, action) => {
       state.books.forEach((book) => {
         if (book.id === action.payload) {
+          console.log(book.id)
+          console.log(action.payload)
           book.isFavorite = !book.isFavorite
         }
       })

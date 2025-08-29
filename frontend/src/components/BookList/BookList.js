@@ -71,9 +71,9 @@ const BookList = () => {
               <div className="book-actions">
                 <span onClick={() => handleToggleFavorite(book.id)}>
                   {book.isFavorite ? (
-                    <BsBookmarkStarFill className="star-icon" />
+                    <BsBookmarkStarFill className="star-icon1" />
                   ) : (
-                    <BsBookmarkStar className="star-icon" />
+                    <BsBookmarkStar className="star-icon2" />
                   )}
                 </span>
 
